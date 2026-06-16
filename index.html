@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini-project Bài 1: Trang Học Tập Semantic</title>
+</head>
+<body>
+
+  <header>
+    <h1>Học Lập Trình Web Mỗi Ngày</h1>
+    <p>Nền tảng tự học HTML5 và CSS3 dành cho người mới bắt đầu</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#chuong-trinh">Chương Trình Học</a></li>
+      <li><a href="#lo-trinh">Lộ Trình & Học Phí</a></li>
+      <li><a href="#tu-van">Đăng Ký Tư Vấn</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="chuong-trinh">
+      <h2>Khóa Học HTML5 Semantic Toàn Diện</h2>
+      <p>Hiểu rõ bản chất các thẻ siêu văn bản và cách xây dựng bố cục website chuẩn cấu trúc ngữ nghĩa.</p>
+      
+      <img src="assets/ui-sketch.png" alt="Sơ đồ phác thảo giao diện UI của trang học tập HTML" width="600">
+
+      <h3>Kiến thức bạn sẽ đạt được:</h3>
+      <ul>
+        <li>Sử dụng thành thạo các thẻ bố cục HTML5 chuẩn SEO.</li>
+        <li>Biết cách tổ chức thông tin bằng bảng (Table) khoa học.</li>
+        <li>Xây dựng form thu thập dữ liệu người dùng chính xác.</li>
+      </ul>
+    </section>
+
+    <section id="lo-trinh">
+      <h2>Lộ Trình Chi Tiết Tuần Đầu Tiên</h2>
+      <table border="1" cellspacing="0" cellpadding="8">
+        <caption>Lịch học phân bổ theo ngày</caption>
+        <thead>
+          <tr>
+            <th>Ngày học</th>
+            <th>Nội dung chi tiết</th>
+            <th>Mục tiêu cần đạt</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ngày 1</td>
+            <td>Thẻ cấu trúc và Thẻ văn bản cơ bản</td>
+            <td>Nắm rõ DOCTYPE, head, body, h1-h6, p</td>
+          </tr>
+          <tr>
+            <td>Ngày 2</td>
+            <td>Thẻ bố cục Semantic nâng cao</td>
+            <td>Phân biệt header, nav, main, section, footer</td>
+          </tr>
+          <tr>
+            <td>Ngày 3</td>
+            <td>Tạo biểu mẫu nhận dữ liệu</td>
+            <td>Làm chủ thẻ form, label, input, select</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="tu-van">
+      <h2>Đăng Ký Nhận Lộ Trình Cá Nhân Hóa</h2>
+      <p>Điền đầy đủ thông tin bên dưới để giảng viên liên hệ hỗ trợ trực tiếp.</p>
+      
+      <form action="/submit-registration" method="POST">
+        <div>
+          <label for="student-name">Họ và tên học viên:</label>
+          <input type="text" id="student-name" name="student_name" placeholder="Ví dụ: Nguyễn Văn A" required>
+        </div>
+        <br>
+        <div>
+          <label for="student-email">Địa chỉ Email:</label>
+          <input type="email" id="student-email" name="student_email" placeholder="name@example.com" required>
+        </div>
+        <br>
+        <div>
+          <label for="learning-goal">Mục tiêu học tập chính:</label>
+          <select id="learning-goal" name="learning_goal">
+            <option value="job">Học để đi làm / Đổi ngành</option>
+            <option value="research">Học phục vụ nghiên cứu / Đồ án</option>
+            <option value="hobby">Học vì đam mê khám phá công nghệ</option>
+          </select>
+        </div>
+        <br>
+        <button type="submit">Gửi Đăng Ký Ngay</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dự án lớp học Web Bài 1. Phát triển bởi Học Viên.</p>
+  </footer>
+
+</body>
+</html>
